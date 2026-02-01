@@ -1,0 +1,47 @@
+{
+  "projectId": "4e287c55-964a-43fc-98a9-cdd325d1b81e",
+  "sourceFile": "input.pdf",
+  "pageNumber": 1,
+  "structures": [
+    {
+      "structureId": "A1",
+      "structureType": "Junction Box",
+      "systemType": "Storm",
+      "sourcePageNumber": 1,
+      "rimElevation": 601.17,
+      "invertIn": 593.54,
+      "invertOut": 593.54,
+      "station": null
+    },
+    {
+      "structureId": "CB3",
+      "structureType": "Catch Basin",
+      "systemType": "Storm",
+      "sourcePageNumber": 1,
+      "rimElevation": 598.93,
+      "invertIn": 593.7,
+      "invertOut": 593.59,
+      "station": null
+    },
+    {
+      "structureId": "EXCB2",
+      "structureType": "Existing Catch Basin",
+      "systemType": "Storm",
+      "sourcePageNumber": 1,
+      "rimElevation": 597.0,
+      "invertIn": null,
+      "invertOut": 593.0,
+      "station": null
+    },
+    {
+      "structureId": "EXCB3",
+      "structureType": "Existing Catch Basin",
+      "systemType": "Storm",
+      "sourcePageNumber": 1,
+      "rimElevation": 598.93,
+      "invertIn": 593.7,
+      "invertOut": 593.59,
+      "station": null
+    }
+  ]
+}

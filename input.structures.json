@@ -1,0 +1,8 @@
+{
+  "projectId": "4649fad7-a7ae-4c25-ab78-3bc9b1db09c8",
+  "sourceFile": "input.pdf",
+  "totalPages": 17,
+  "extractionMethod": "TextParsing+Regex+Proximity",
+  "totalStructuresFound": 0,
+  "pages": []
+}
